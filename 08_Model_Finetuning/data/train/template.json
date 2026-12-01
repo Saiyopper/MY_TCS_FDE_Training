@@ -1,0 +1,4 @@
+{
+  "prompt": "Below is an instruction with an input. Write a response that completes the request.\n\n### Instruction:\n{instruction}\n\n### Input:\n{context}\n\n### Response:\n",
+  "completion": " {response}"
+}

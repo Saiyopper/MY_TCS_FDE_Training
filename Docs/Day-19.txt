@@ -1,0 +1,58 @@
+
+
+1. Discussion on the Project
+2. Langsmith 
+    Agentic Loop : traces
+    UI -> loggers
+        graphana prometheous
+3. Inferencing 
+4. Model Finetuning -> [LLM [cost, compliances] , SLM [OCR, Language translation, data extraction, propritery data]]
+    1. opensource -> meta, huggingface, deepseek, kagel ...
+    2. propeitary models -> LAW, Healthcare, BFSI - data 
+
+    1. Foundation model
+    2. dataset:
+        [algorithm(transformers), [training] Lora, PEFT, Ngram, lgram ...]
+
+    1. Infrastructure -> huge infra -> gpu's ram distributed network systems [cloud] -> trainned mode [deployable]
+    2. trainned model infra -> moderate infra.
+
+AWS: 
+    training the model: sagemaker [studio, mange the models and data sets and evaluation - golden dataset]
+    deploy: bedrock
+
+Transformers: 
+    base knowledge -> 
+    new instruction = RLF ->   {
+            "instruction": "Classify the intent of this message.",
+            "context": ["My card still has not arrived.", "haven't recived the card still"]
+            "response": "card_arrival",
+        }
+
+    Chat Applications: 
+        1. cahtgpt, claude ai -> universal
+        2. amazon.com -> [products] 
+
+    DataLake -> data sets
+
+
+AWS -> Sagemaker: 
+    1. Cloud Studio
+    2. Destop studio
+    3. sdk to train your models using PL
+
+AWS [] - Training Algorithm 
+    Step 1. foundation model selection
+    Step 2. Deploy foundation model -> aws infra -> gpu ram n/w io  
+    Step 3. prepare golden data set -> prompt -> expected response
+    Step 4. test your FM with golden data set -> result 
+    Step 5. evaluate the results [golden data set [expected response]+[actual response]]
+    Step 6. note the metrics
+    Step 7. Identify propritary data set [doamin specific data set]
+    Step 8. training your model
+    Step 9. select you training algorithms [PEFT, Lora ...]
+    Step 10. Train the model
+    Step 11. test your CM with golden data set -> result 
+    Step 12. evaluate the results [golden data set [expected response]+[actual response]]
+    Step 13. note the metrics
+    Step 14. evaluate for the improvements.

@@ -1,0 +1,23 @@
+
+
+1. Lab Sagemaker:
+    1. select the data set
+    2. prepare test cases
+    3. run against a model -> collect the response and grade [evaluation - human, code, llm as judge]
+    4. train the model
+    5. run the test cases custom model -> collect the response and grade [evaluation - human, code, llm as judge]
+
+1. models deployed ->
+    1. validate the model -> base model
+    2. training the mode -> training model
+    3. trained model -> custom model 
+
+
+2. Asseesment capstone.
+
+3. patterns -> 
+    1. react -> agentic loop
+    2. supervisor and worker nodes [agentic is os, agents]
+    3. 
+
+
